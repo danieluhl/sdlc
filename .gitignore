@@ -17,7 +17,7 @@ yarn-error.log*
 # OS and editor local files
 .DS_Store
 .idea/
-.vscode/
+.vscode/*
 !.vscode/extensions.json
 
 # Environment and local config files
