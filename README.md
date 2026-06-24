@@ -24,6 +24,8 @@ pnpm install
 export CURSOR_API_KEY="cursor_..."
 ```
 
+Local environment files, package-manager config, and provider credentials are ignored by default; commit only sanitized examples such as `.env.example`.
+
 Target repo requirements:
 
 - Git `origin` remote (for cloud clone URL)
