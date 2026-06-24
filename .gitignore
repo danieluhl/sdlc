@@ -1,5 +1,54 @@
-node_modules
-.DS_Store
+# Dependencies
+node_modules/
+
+# Build and tool output
+dist/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# Logs
 *.log
-dist
-.cache
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and editor local files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Environment and local config files
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.yarnrc.yml
+
+# Secrets, keys, and certificates
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.crt
+*.cer
+*.csr
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.keystore
+*.jks
+credentials.json
+*credentials*.json
+*service-account*.json
+serviceAccountKey.json
+
+# Local cloud/provider credentials
+.aws/
+.azure/
+.gcloud/
