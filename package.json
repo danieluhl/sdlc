@@ -1,0 +1,27 @@
+{
+  "name": "sdlc",
+  "version": "1.0.0",
+  "description": "Cursor SDK SDLC workflow runner",
+  "type": "module",
+  "bin": {
+    "sdlc": "./bin/sdlc.js"
+  },
+  "scripts": {
+    "sdlc": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "dependencies": {
+    "@connectrpc/connect-node": "^1.7.0",
+    "@cursor/sdk": "^1.0.20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
